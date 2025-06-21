@@ -1,0 +1,19 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.header {
+    margin: 2rem 1rem 3rem;
+}
+.transforming {
+    margin: 2rem 1rem 5rem;
+}
+textarea {
+    width: 20rem;
+    height: 20rem;
+    padding: 1rem 1rem 3rem;
+}
+.hidden {
+    display: none;
+}
