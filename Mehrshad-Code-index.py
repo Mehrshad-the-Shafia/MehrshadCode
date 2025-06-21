@@ -51,10 +51,10 @@ def encoder(text):
             pos = get_position(ch)
             code = f"{g}{sg}{pos}"
             encoded.append(code)
-        elif ch == "" or not ch.isalnum():
+        elif ch == " " or not ch.isalnum():
             prime = prime_out[prime_index]
             prime_index += 1
             encoded.append(str(prime))
         else:
             pass
-    return "".join(encoded)
+    return " ".join(encoded)
