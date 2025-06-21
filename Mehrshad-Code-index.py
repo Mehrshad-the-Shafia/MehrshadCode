@@ -22,3 +22,39 @@ def get_subgroup(letter):
         if letter in subgroup:
             return i
     return None
+# Getting position of a nummber in groups for each letter
+def get_position(letter):
+    letter = letter.upper()
+    if letter in g1:
+        return g1.index(letter) + 1
+    elif letter in g2:
+        return g2.index(letter) + 1
+    elif letter in g3:
+        return g3,index(letter) + 1
+    else:
+        return None
+# Prime numbers for spaces and punctuation
+def get_prime():
+    prime_num = sympy.primerange(5,5000)
+    return list(prime_num)
+prime_out = get_prime()
+# Encoding
+def encoder(text):
+    text = text.upper()
+    encoded = []
+    prime-index = 0
+# Making the 3-digit numbers and prime numbers sensable
+    for ch in text:
+        if ch.isalpha():
+            g = get_group(ch)
+            sg = get_subgroup(ch)
+            pos = get_position(ch)
+            code = f"{g}{sg}{pos}"
+            encoded.append(code)
+        elif ch == "" or not ch.isalnum():
+            prime = prime_out[prime_index]
+            prime_index += 1
+            encoded.append(str(prime))
+        else:
+            pass
+    return "".join(encoded)
