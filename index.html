@@ -7,22 +7,27 @@
     <title>Mehrshad Code</title>
   </head>
   <body>
-    <header class="header">
-      <h2>Mehrshad Code</h2>
-      <p>
-        The so-called "Mehrshad Code" is a way of text encoding that I've
-        created. It's somehow like the famous Morse Code, in which each unique
-        assembly of lines and dots represented a letter of the alphabet. In my
-        code, letters are transformed into numerics.
-      </p>
-    </header>
-    <section class="transforming">
+    <section class="container">
+      <header class="header">
+        <h2>Mehrshad Code</h2>
+        <p>
+          The so-called "Mehrshad Code" is a way of text encoding that I've
+          created. It's somehow like the famous Morse Code, in which each unique
+          assembly of lines and dots represented a letter of the alphabet. In my
+          code, letters are transformed into numerics.
+        </p>
+      </header>
       <div class="inputs">
-        <label for="decode">decode</label>
-        <label for="encode">encode</label>
-        <input type="checkbox" name="decode" />
-        <input type="checkbox" name="encode" />
+        <div class="inputs-decode">
+          <label for="decode">decode</label>
+          <input type="checkbox" name="decode" />
+        </div>
+        <div class="inputs-encode">
+          <label for="encode">encode</label>
+          <input type="checkbox" name="encode" />
+        </div>
       </div>
+      <div class="button"><button class="button">Translate</button></div>
       <div class="texts">
         <textarea
           name="visible"
@@ -32,7 +37,6 @@
         ></textarea>
         <textarea name="hidden" id="hidden" class="hidden"></textarea>
       </div>
-      <div class="button"><button class="button">Translate</button></div>
     </section>
   </body>
 </html>
