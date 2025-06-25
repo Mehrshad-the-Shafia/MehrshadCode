@@ -58,3 +58,6 @@ def encoder(text):
         else:
             pass
     return " ".join(encoded)
+
+encoded = encoder("hi")
+print("Encoded:",encoded)
