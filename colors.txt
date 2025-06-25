@@ -1,0 +1,9 @@
+teal:rgb(10, 186, 181)
+
+mint:rgb(86, 223, 207)
+
+light mint:rgb(173, 238, 217)
+
+light pink:rgb(255, 237, 243)
+
+grey:rgba(128, 128, 128, 0.258)
