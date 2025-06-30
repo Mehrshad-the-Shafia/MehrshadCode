@@ -67,6 +67,32 @@ textarea:nth-child(1) {
 .hidden {
     display: none;
 }
+footer {
+    width: 30rem;
+    height: 8rem;
+    background-color: rgb(173, 238, 217);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.5rem;
+    border-radius: 2rem;
+}
+footer a {
+    color: black;
+}
+footer div {
+    display: flex;
+    height: 2rem;
+    width: 100%;
+    overflow: hidden;
+    padding: 0 -2rem;
+    background-color: rgb(86, 223, 207);
+}
+footer img {
+    width: 2rem;
+    height: 100%;
+}
 button:hover {
     border: none;
 }
