@@ -1,9 +1,10 @@
+import sympy
 # Groups
-g1 = ["A","D","G","J","M","P","S","V","Y"]
-g2 = ["B","E","H","K","N","Q","T","W","Z"]
-g3 = ["C","F","I","L","O","R","U","X"]
+g1 = ("A","D","G","J","M","P","S","V","Y")
+g2 = ("B","E","H","K","N","Q","T","W","Z")
+g3 = ("C","F","I","L","O","R","U","X")
 # Subgroups
-sg = [["A","D","G"],["J","M","P"],["S","V","Y"],["B","E","H"],["K","N","Q"],["T","W","Z"],["C","F","I"],["L","O","R"],["U","X"]]
+sg = (("A","D","G"),("J","M","P"),("S","V","Y"),("B","E","H"),("K","N","Q"),("T","W","Z"),("C","F","I"),("L","O","R"),("U","X"))
 # Getting group number from each letter
 def get_group(letter):
     letter = letter.upper()
@@ -30,7 +31,7 @@ def get_position(letter):
     elif letter in g2:
         return g2.index(letter) + 1
     elif letter in g3:
-        return g3,index(letter) + 1
+        return g3.index(letter) + 1
     else:
         return None
 # Prime numbers for spaces and punctuation
@@ -42,7 +43,7 @@ prime_out = get_prime()
 def encoder(text):
     text = text.upper()
     encoded = []
-    prime-index = 0
+    the_prime = 0
 # Making the 3-digit numbers and prime numbers sensable
     for ch in text:
         if ch.isalpha():
@@ -52,12 +53,10 @@ def encoder(text):
             code = f"{g}{sg}{pos}"
             encoded.append(code)
         elif ch == " " or not ch.isalnum():
-            prime = prime_out[prime_index]
-            prime_index += 1
+            prime = prime_out[the_prime]
+            the_prime += 1
             encoded.append(str(prime))
         else:
             pass
-    return " ".join(encoded)
+    return "".join(encoded)
 
-encoded = encoder("hi")
-print("Encoded:",encoded)
