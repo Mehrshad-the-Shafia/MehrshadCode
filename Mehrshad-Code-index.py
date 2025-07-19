@@ -36,8 +36,9 @@ def get_position(letter):
         return None
 # Prime numbers for spaces and punctuation
 def get_prime():
-    prime_num = sympy.primerange(5,5000)
-    return list(prime_num)
+    prime_list = []
+    prime_num = sympy.primerange(5,10000)
+    prime_list = prime_list.append(prime_num)
 prime_out = get_prime()
 # Encoding
 def encoder(text):
@@ -59,4 +60,3 @@ def encoder(text):
         else:
             pass
     return "".join(encoded)
-
