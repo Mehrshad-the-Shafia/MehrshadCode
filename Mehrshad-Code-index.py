@@ -39,13 +39,12 @@ def get_prime():
     prime_list = []
     prime_num = sympy.primerange(5,10000)
     prime_list = prime_list.append(prime_num)
-prime_out = get_prime()
+primer = get_prime()
 # Encoding
 def encoder(text):
     text = text.upper()
     encoded = []
     the_prime = 0
-# Making the 3-digit numbers and prime numbers sensable
     for ch in text:
         if ch.isalpha():
             g = get_group(ch)
@@ -54,9 +53,47 @@ def encoder(text):
             code = f"{g}{sg}{pos}"
             encoded.append(code)
         elif ch == " " or not ch.isalnum():
-            prime = prime_out[the_prime]
+            prime = primer[the_prime]
             the_prime += 1
             encoded.append(str(prime))
         else:
             pass
     return "".join(encoded)
+# Decoding
+def decoder(cotext):
+    parts = cotext.split()
+    decoded = []
+    for part in parts:
+        if part.isdigit():
+            if part[0] not in ["1", "2", "3"]:
+                decoded.append(" ")
+            else:
+                if len(part) != 3:
+                    decoded.append("$")
+                    continue
+                else:
+                    # example is "k"
+                    cg = int(part[0]) #2
+                    cpos = int(part[2])
+                    cpos = cpos - 1
+                    if cg == 1:
+                        r = g1[cpos]
+                    elif cg == 2:
+                        r = g2[cpos]
+                    elif cg == 3:
+                        r = g3[cpos]
+                    else:
+                        pass
+                    return r
+                            
+                
+#
+
+f = encoder("hi there!")
+print(f)
+
+
+
+
+
+
