@@ -45,6 +45,7 @@ def encoder(text):
     text = text.upper()
     encoded = []
     the_prime = 0
+
     for ch in text:
         if ch.isalpha():
             g = get_group(ch)
@@ -58,7 +59,8 @@ def encoder(text):
             encoded.append(str(prime))
         else:
             pass
-    return "".join(encoded)
+        e = "".join(encoded)
+        return e
 # Decoding
 def decoder(cotext):
     parts = cotext.split()
@@ -66,10 +68,12 @@ def decoder(cotext):
     for part in parts:
         if part.isdigit():
             if part[0] not in ["1", "2", "3"]:
-                decoded.append(" ")
+                 r = decoded.append(" ")
+                 return r
             else:
                 if len(part) != 3:
-                    decoded.append("$")
+                    r = decoded.append("$")
+                    return r
                     continue
                 else:
                     # example is "k"
@@ -89,7 +93,7 @@ def decoder(cotext):
                 
 #
 
-f = encoder("hi there!")
+f = decoder("5")
 print(f)
 
 
